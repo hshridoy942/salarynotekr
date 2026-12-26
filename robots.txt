@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hshridoy942.github.io/salarynotekr/sitemap.xml
